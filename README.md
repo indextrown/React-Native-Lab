@@ -47,6 +47,7 @@ adb shell am start -a android.intent.action.VIEW -d "exp://192.168.0.16:8082"
 ```
 
 ## Reference
+- [typescript doc](https://typescript-kr.github.io)
 - [개발 환경 설정](https://reactnative.dev/docs/set-up-your-environment)
 - [기존 앱에 통합](https://reactnative.dev/docs/integration-with-existing-apps?language=apple)
 - [프레임워크 없이 시작](https://reactnative.dev/docs/getting-started-without-a-framework)
