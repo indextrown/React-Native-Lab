@@ -46,6 +46,31 @@ adb shell am start -a android.intent.action.VIEW -d "exp://xnnmday-anonymous-808
 adb shell am start -a android.intent.action.VIEW -d "exp://192.168.0.16:8082"
 ```
 
+## Trouble Shooting
+```bash
+# [!] Invalid `Podfile` file: incompatible character encodings: UTF-8 and ASCII-8BIT.
+
+# 심볼릭 링크 추가
+mkdir -p ~/dev-rn
+ln -s "/Users/kimdonghyeon/2025/개발/React-Native-Lab/BrownfieldPlayground" \
+~/dev-rn/BrownfieldPlayground
+cd ~/dev-rn/BrownfieldPlayground
+
+# 심볼릭 링크 삭제
+rm ~/dev-rn/BrownfieldPlayground
+```
+
+## Brownfield
+```bash
+# Gemfile을 보고 CocoaPods 실행에 필요한 Ruby 도구 설치.
+cd BrownfieldPlayground
+bundle install
+
+# Podfile을 보고 iOS 프로젝트에 React Native 라이브러리 연결
+cd ios/BrownField
+bundle exec pod install
+```
+
 ## Reference
 - [typescript doc](https://typescript-kr.github.io)
 - [개발 환경 설정](https://reactnative.dev/docs/set-up-your-environment)
@@ -55,3 +80,5 @@ adb shell am start -a android.intent.action.VIEW -d "exp://192.168.0.16:8082"
 - https://docs.expo.dev/
 - [Blog](https://velog.io/@nudge411/Claude-AI-React-Native-CLI%EC%97%90%EC%84%9C-Expo%EB%A1%9C-%EB%84%98%EC%96%B4%EA%B0%80%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-5%EB%85%84%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%9D%98-%EC%99%84%EC%A0%84-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [Blog](https://velog.io/@hongduhyeon/React-Native-FlatList)
+- [Blog](https://velog.io/@jonghokim27/%EA%B8%B0%EC%A1%B4-%EC%95%B1%EA%B3%BC-React-Native-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0-Android-Integrating-React-Native-with-Existing-Apps)
+- [Karrot](https://debugmarketing.tistory.com/7)
