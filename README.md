@@ -71,6 +71,17 @@ cd ios/BrownField
 bundle exec pod install
 ```
 
+## Android Brownfield
+```bash
+cd AndroidBrownFieldPlayground
+
+# Android 앱 빌드
+./gradlew :app:assembleDebug
+
+# PopPang RN Android 릴리즈 다운로드 및 적용
+./scripts/download-rn-release.sh v0.1.0
+```
+
 ## Reference
 - [typescript doc](https://typescript-kr.github.io)
 - [개발 환경 설정](https://reactnative.dev/docs/set-up-your-environment)

@@ -4,6 +4,20 @@
 # Editor
 .vscode/
 .idea/
+*.iml
+
+# Android / Gradle
+.gradle/
+.kotlin/
+.cxx/
+local.properties
+*.bundle
+.rn-release-temp/
+
+# Downloaded React Native release artifacts
+AndroidBrownFieldPlayground/Vendor/
+PopPangBrownField/PopPangBrownField/Vendor/
+PopPangBrownField/PopPangBrownField/Resources/ReactNative/
 
 # Logs
 *.log
