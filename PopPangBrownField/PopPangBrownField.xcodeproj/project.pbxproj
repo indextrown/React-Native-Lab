@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		DF5C46803000CF5F00FA1313 /* PrebuiltReactNativeFrameworks in Frameworks */ = {isa = PBXBuildFile; productRef = DF5C467F3000CF5F00FA1313 /* PrebuiltReactNativeFrameworks */; };
-		DFBB44C43000EB70005A5FAA /* PrebuiltReactNativeFrameworks in Frameworks */ = {isa = PBXBuildFile; productRef = DFBB44C33000EB70005A5FAA /* PrebuiltReactNativeFrameworks */; };
-		DFBB44C73000EED0005A5FAA /* PrebuiltReactNativeFrameworks in Frameworks */ = {isa = PBXBuildFile; productRef = DFBB44C63000EED0005A5FAA /* PrebuiltReactNativeFrameworks */; };
+		DF8BE20D3004B64B00A6CAF3 /* PrebuiltReactNativeFrameworks in Frameworks */ = {isa = PBXBuildFile; productRef = DF8BE20C3004B64B00A6CAF3 /* PrebuiltReactNativeFrameworks */; };
+		F0B1C2D3E4F5061728394A5B /* PopPangBrownField/Resources/ReactNative in Resources */ = {isa = PBXBuildFile; fileRef = F0A1B2C3D4E5F60718293A4B /* PopPangBrownField/Resources/ReactNative */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		DF5C46633000CEE000FA1313 /* PopPangBrownField.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PopPangBrownField.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0A1B2C3D4E5F60718293A4B /* PopPangBrownField/Resources/ReactNative */ = {isa = PBXFileReference; lastKnownFileType = folder; path = PopPangBrownField/Resources/ReactNative; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -29,9 +29,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DF5C46803000CF5F00FA1313 /* PrebuiltReactNativeFrameworks in Frameworks */,
-				DFBB44C43000EB70005A5FAA /* PrebuiltReactNativeFrameworks in Frameworks */,
-				DFBB44C73000EED0005A5FAA /* PrebuiltReactNativeFrameworks in Frameworks */,
+				DF8BE20D3004B64B00A6CAF3 /* PrebuiltReactNativeFrameworks in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -42,6 +40,7 @@
 			isa = PBXGroup;
 			children = (
 				DF5C46653000CEE000FA1313 /* PopPangBrownField */,
+				F0A1B2C3D4E5F60718293A4B /* PopPangBrownField/Resources/ReactNative */,
 				DF5C46643000CEE000FA1313 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -77,6 +76,8 @@
 				DF5C467F3000CF5F00FA1313 /* PrebuiltReactNativeFrameworks */,
 				DFBB44C33000EB70005A5FAA /* PrebuiltReactNativeFrameworks */,
 				DFBB44C63000EED0005A5FAA /* PrebuiltReactNativeFrameworks */,
+				DFF22BEF300404EE00DD15C0 /* PrebuiltReactNativeFrameworks */,
+				DF8BE20C3004B64B00A6CAF3 /* PrebuiltReactNativeFrameworks */,
 			);
 			productName = PopPangBrownField;
 			productReference = DF5C46633000CEE000FA1313 /* PopPangBrownField.app */;
@@ -107,7 +108,7 @@
 			mainGroup = DF5C465A3000CEE000FA1313;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				DFBB44C53000EED0005A5FAA /* XCLocalSwiftPackageReference "PopPangBrownField/Vendor/PrebuiltReactNativeFrameworks" */,
+				DF8BE20B3004B64B00A6CAF3 /* XCLocalSwiftPackageReference "PopPangBrownField/Vendor/PrebuiltReactNativeFrameworks" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DF5C46643000CEE000FA1313 /* Products */;
@@ -124,6 +125,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F0B1C2D3E4F5061728394A5B /* PopPangBrownField/Resources/ReactNative in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -276,7 +278,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -309,7 +311,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -351,7 +353,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		DFBB44C53000EED0005A5FAA /* XCLocalSwiftPackageReference "PopPangBrownField/Vendor/PrebuiltReactNativeFrameworks" */ = {
+		DF8BE20B3004B64B00A6CAF3 /* XCLocalSwiftPackageReference "PopPangBrownField/Vendor/PrebuiltReactNativeFrameworks" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = PopPangBrownField/Vendor/PrebuiltReactNativeFrameworks;
 		};
@@ -362,11 +364,19 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = PrebuiltReactNativeFrameworks;
 		};
+		DF8BE20C3004B64B00A6CAF3 /* PrebuiltReactNativeFrameworks */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PrebuiltReactNativeFrameworks;
+		};
 		DFBB44C33000EB70005A5FAA /* PrebuiltReactNativeFrameworks */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = PrebuiltReactNativeFrameworks;
 		};
 		DFBB44C63000EED0005A5FAA /* PrebuiltReactNativeFrameworks */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PrebuiltReactNativeFrameworks;
+		};
+		DFF22BEF300404EE00DD15C0 /* PrebuiltReactNativeFrameworks */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = PrebuiltReactNativeFrameworks;
 		};

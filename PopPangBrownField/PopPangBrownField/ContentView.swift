@@ -225,13 +225,22 @@ struct ReactNativeScreen: UIViewControllerRepresentable {
 struct ContentView: View {
 
     var body: some View {
+//        ReactNativeScreen(
+        
+//            moduleName: "PopPangRNRoot",
+//            initialProperties: [
+//                "feature": "admin",
+//                "userUuid": "test-user-uuid-1234"
+//            ]
+//        )
         ReactNativeScreen(
             moduleName: "PopPangRNRoot",
             initialProperties: [
-                "name": "PopPangBrownField"
+                "feature": "request-management",
+                "userUuid": "4c3b9a55-f4ee-42cc-9bd2-82a5c811db13"
             ]
         )
-        .ignoresSafeArea()
+//        .ignoresSafeArea()
     }
 }
 
